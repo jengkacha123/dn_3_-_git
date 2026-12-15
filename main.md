@@ -1,2 +1,3 @@
 main
-add (b)
+add(a)
+add(b)
